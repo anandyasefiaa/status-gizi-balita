@@ -1,0 +1,36 @@
+{
+  "fitur_urut": [
+    "JK",
+    "Usia",
+    "Berat",
+    "Tinggi",
+    "LiLA"
+  ],
+  "kelas": [
+    "Gizi Baik",
+    "Gizi Buruk",
+    "Gizi Kurang",
+    "Gizi Lebih",
+    "Obesitas",
+    "Resiko Gizi Lebih"
+  ],
+  "mapping_jk": {
+    "L": 1,
+    "P": 0
+  },
+  "satuan_usia": "tahun",
+  "normalisasi": "MinMaxScaler (fit pada seluruh data training)",
+  "model_terbaik": "Skenario 2 - RF + MinMaxScaler + SMOTE + GridSearchCV",
+  "best_params": {
+    "max_depth": 20,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "n_estimators": 200
+  },
+  "metrik_final": {
+    "accuracy": 0.4672,
+    "precision": 0.5789,
+    "recall": 0.4672,
+    "f1": 0.4937
+  }
+}
