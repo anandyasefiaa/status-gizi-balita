@@ -66,7 +66,7 @@ def prediksi(df_fitur, model, scaler, le):
 # --------------------------------------------------------------------------
 # Header
 # --------------------------------------------------------------------------
-st.title("🍎 Klasifikasi Status Gizi Balita")
+st.title("Klasifikasi Status Gizi Balita")
 st.caption("Random Forest + Normalisasi (MinMaxScaler) + SMOTE + GridSearchCV")
 
 try:
