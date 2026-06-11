@@ -37,8 +37,7 @@ KETERANGAN_KELAS = {
     "Resiko Gizi Lebih": "Peringatan dini kecenderungan kelebihan berat badan.",
 }
 
-st.set_page_config(page_title="Klasifikasi Status Gizi Balita",
-                   page_icon="🍎", layout="centered")
+st.set_page_config(page_title="Klasifikasi Status Gizi Balita", layout="centered")
 
 
 # --------------------------------------------------------------------------
