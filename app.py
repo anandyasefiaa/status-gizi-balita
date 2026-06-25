@@ -67,7 +67,7 @@ def prediksi(df_fitur, model, scaler, le):
 # Header
 # --------------------------------------------------------------------------
 st.title("Klasifikasi Status Gizi Balita")
-st.caption("Random Forest + Normalisasi (MinMaxScaler) + SMOTE + GridSearchCV")
+st.caption("Random Forest + SMOTE + GridSearchCV")
 
 try:
     model, scaler, le, meta = muat_artefak()
@@ -171,7 +171,7 @@ with tab3:
     st.markdown(
         f"""
 - **Algoritma**: Random Forest dengan hyperparameter tuning GridSearchCV
-- **Praproses Skenario 2**: Normalisasi MinMaxScaler → SMOTE → pelatihan
+- **Praproses Skenario 2**:  SMOTE → pelatihan
 - **Fitur input** (urut): {", ".join(FITUR)}
 - **Encoding Jenis Kelamin**: Laki-laki = 1, Perempuan = 0
 - **Satuan Usia**: tahun
