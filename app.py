@@ -95,7 +95,7 @@ with tab1:
     c1, c2 = st.columns(2)
     with c1:
         jk = st.selectbox("Jenis Kelamin", list(MAP_JK.keys()))
-        usia = st.number_input("Usia (tahun)", min_value=0.1, max_value=1.0,
+        usia = st.number_input("Usia (tahun)", min_value=0.1, max_value=12.0,
                                value=3.0, step=0.5)
         lila = st.number_input("LiLA (cm)", min_value=1.0, max_value=50.0,
                                value=14.0, step=0.1)
