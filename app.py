@@ -95,14 +95,14 @@ with tab1:
     c1, c2 = st.columns(2)
     with c1:
         jk = st.selectbox("Jenis Kelamin", list(MAP_JK.keys()))
-        usia = st.number_input("Usia (tahun)", min_value=0.0, max_value=6.0,
+        usia = st.number_input("Usia (tahun)", min_value=0.1, max_value=1.0,
                                value=3.0, step=0.5)
-        lila = st.number_input("LiLA (cm)", min_value=5.0, max_value=30.0,
+        lila = st.number_input("LiLA (cm)", min_value=1.0, max_value=50.0,
                                value=14.0, step=0.1)
     with c2:
         berat = st.number_input("Berat Badan (kg)", min_value=1.0, max_value=40.0,
                                 value=12.0, step=0.1)
-        tinggi = st.number_input("Tinggi Badan (cm)", min_value=30.0, max_value=130.0,
+        tinggi = st.number_input("Tinggi Badan (cm)", min_value=10.0, max_value=150.0,
                                  value=90.0, step=0.5)
 
     if st.button("Prediksi Status Gizi", type="primary"):
